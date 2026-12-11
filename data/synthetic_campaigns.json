@@ -1,0 +1,692 @@
+{
+  "rows": [
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-02",
+      "impressions": 1712,
+      "clicks": 8,
+      "spend_usd": 15.89
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-03",
+      "impressions": 2806,
+      "clicks": 62,
+      "spend_usd": 63.44
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-04",
+      "impressions": 1639,
+      "clicks": 74,
+      "spend_usd": 69.49
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-05",
+      "impressions": 4256,
+      "clicks": 13,
+      "spend_usd": 11.02
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-06",
+      "impressions": 2591,
+      "clicks": 34,
+      "spend_usd": 54.69
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-07",
+      "impressions": 1017,
+      "clicks": 40,
+      "spend_usd": 44.73
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-08",
+      "impressions": 4236,
+      "clicks": 61,
+      "spend_usd": 92.64
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-09",
+      "impressions": 3078,
+      "clicks": 6,
+      "spend_usd": 12.08
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-10",
+      "impressions": 2107,
+      "clicks": 94,
+      "spend_usd": 138.76
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-11",
+      "impressions": 3076,
+      "clicks": 44,
+      "spend_usd": 50.36
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-12",
+      "impressions": 3557,
+      "clicks": 31,
+      "spend_usd": 29.4
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-13",
+      "impressions": 1592,
+      "clicks": 50,
+      "spend_usd": 107.8
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-14",
+      "impressions": 2966,
+      "clicks": 16,
+      "spend_usd": 31.48
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-15",
+      "impressions": 1822,
+      "clicks": 53,
+      "spend_usd": 49.08
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-16",
+      "impressions": 3201,
+      "clicks": 97,
+      "spend_usd": 167.21
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-17",
+      "impressions": 1369,
+      "clicks": 10,
+      "spend_usd": 18.58
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-18",
+      "impressions": 3170,
+      "clicks": 25,
+      "spend_usd": 54.21
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-19",
+      "impressions": 1627,
+      "clicks": 53,
+      "spend_usd": 65.97
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-20",
+      "impressions": 3788,
+      "clicks": 46,
+      "spend_usd": 64.05
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-21",
+      "impressions": 2516,
+      "clicks": 90,
+      "spend_usd": 110.44
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-search",
+      "date": "2026-03-22",
+      "impressions": 1384,
+      "clicks": 26,
+      "spend_usd": 43.02
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-02",
+      "impressions": 2805,
+      "clicks": 46,
+      "spend_usd": 70.82
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-03",
+      "impressions": 3011,
+      "clicks": 147,
+      "spend_usd": 169.25
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-04",
+      "impressions": 3456,
+      "clicks": 19,
+      "spend_usd": 22.16
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-05",
+      "impressions": 1062,
+      "clicks": 25,
+      "spend_usd": 36.05
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-06",
+      "impressions": 1342,
+      "clicks": 18,
+      "spend_usd": 40.7
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-07",
+      "impressions": 3377,
+      "clicks": 59,
+      "spend_usd": 109.07
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-08",
+      "impressions": 4041,
+      "clicks": 169,
+      "spend_usd": 259.27
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-09",
+      "impressions": 2969,
+      "clicks": 40,
+      "spend_usd": 47.78
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-10",
+      "impressions": 2952,
+      "clicks": 114,
+      "spend_usd": 254.96
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-11",
+      "impressions": 4071,
+      "clicks": 97,
+      "spend_usd": 111.64
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-12",
+      "impressions": 1933,
+      "clicks": 70,
+      "spend_usd": 111.27
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-13",
+      "impressions": 1185,
+      "clicks": 12,
+      "spend_usd": 12.53
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-14",
+      "impressions": 2110,
+      "clicks": 92,
+      "spend_usd": 135.74
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-15",
+      "impressions": 1320,
+      "clicks": 29,
+      "spend_usd": 40.91
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-16",
+      "impressions": 4634,
+      "clicks": 140,
+      "spend_usd": 168.32
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-17",
+      "impressions": 894,
+      "clicks": 12,
+      "spend_usd": 22.69
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-18",
+      "impressions": 2985,
+      "clicks": 92,
+      "spend_usd": 90.02
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-19",
+      "impressions": 4361,
+      "clicks": 45,
+      "spend_usd": 68.67
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-20",
+      "impressions": 2957,
+      "clicks": 133,
+      "spend_usd": 268.55
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-21",
+      "impressions": 4958,
+      "clicks": 238,
+      "spend_usd": 230.92
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "client-alpha-social",
+      "date": "2026-03-22",
+      "impressions": 3244,
+      "clicks": 134,
+      "spend_usd": 237.76
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-02",
+      "impressions": 2052,
+      "clicks": 52,
+      "spend_usd": 105.04
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-03",
+      "impressions": 804,
+      "clicks": 25,
+      "spend_usd": 39.54
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-04",
+      "impressions": 1716,
+      "clicks": 51,
+      "spend_usd": 112.5
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-05",
+      "impressions": 3319,
+      "clicks": 66,
+      "spend_usd": 58.92
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-06",
+      "impressions": 1445,
+      "clicks": 15,
+      "spend_usd": 29.57
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-07",
+      "impressions": 1366,
+      "clicks": 21,
+      "spend_usd": 21.11
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-08",
+      "impressions": 4693,
+      "clicks": 145,
+      "spend_usd": 154.31
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-09",
+      "impressions": 4266,
+      "clicks": 59,
+      "spend_usd": 134.89
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-10",
+      "impressions": 2447,
+      "clicks": 96,
+      "spend_usd": 124.68
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-11",
+      "impressions": 3859,
+      "clicks": 117,
+      "spend_usd": 262.01
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-12",
+      "impressions": 4498,
+      "clicks": 35,
+      "spend_usd": 41.88
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-13",
+      "impressions": 1324,
+      "clicks": 26,
+      "spend_usd": 21.68
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-14",
+      "impressions": 2685,
+      "clicks": 61,
+      "spend_usd": 49.5
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-15",
+      "impressions": 1282,
+      "clicks": 19,
+      "spend_usd": 17.25
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-16",
+      "impressions": 1057,
+      "clicks": 26,
+      "spend_usd": 23.75
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-17",
+      "impressions": 2749,
+      "clicks": 76,
+      "spend_usd": 142.15
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-18",
+      "impressions": 2555,
+      "clicks": 74,
+      "spend_usd": 74.87
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-19",
+      "impressions": 4672,
+      "clicks": 67,
+      "spend_usd": 137.71
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-20",
+      "impressions": 4134,
+      "clicks": 53,
+      "spend_usd": 50.4
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-21",
+      "impressions": 4331,
+      "clicks": 95,
+      "spend_usd": 140.38
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-search",
+      "date": "2026-03-22",
+      "impressions": 4625,
+      "clicks": 226,
+      "spend_usd": 444.43
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-02",
+      "impressions": 1606,
+      "clicks": 12,
+      "spend_usd": 17.33
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-03",
+      "impressions": 3579,
+      "clicks": 32,
+      "spend_usd": 38.33
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-04",
+      "impressions": 2358,
+      "clicks": 73,
+      "spend_usd": 110.8
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-05",
+      "impressions": 4256,
+      "clicks": 51,
+      "spend_usd": 63.53
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-06",
+      "impressions": 2846,
+      "clicks": 24,
+      "spend_usd": 36.22
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-07",
+      "impressions": 1602,
+      "clicks": 11,
+      "spend_usd": 20.28
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-08",
+      "impressions": 920,
+      "clicks": 10,
+      "spend_usd": 22.82
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-09",
+      "impressions": 2736,
+      "clicks": 47,
+      "spend_usd": 68.16
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-10",
+      "impressions": 4743,
+      "clicks": 59,
+      "spend_usd": 128.82
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-11",
+      "impressions": 1280,
+      "clicks": 15,
+      "spend_usd": 21.1
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-12",
+      "impressions": 3998,
+      "clicks": 72,
+      "spend_usd": 164.33
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-13",
+      "impressions": 4527,
+      "clicks": 78,
+      "spend_usd": 115.19
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-14",
+      "impressions": 4786,
+      "clicks": 44,
+      "spend_usd": 48.57
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-15",
+      "impressions": 2583,
+      "clicks": 128,
+      "spend_usd": 114.38
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-16",
+      "impressions": 1299,
+      "clicks": 52,
+      "spend_usd": 67.69
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-17",
+      "impressions": 1210,
+      "clicks": 42,
+      "spend_usd": 65.64
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-18",
+      "impressions": 2089,
+      "clicks": 12,
+      "spend_usd": 28.05
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-19",
+      "impressions": 1456,
+      "clicks": 28,
+      "spend_usd": 25.47
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-20",
+      "impressions": 1356,
+      "clicks": 48,
+      "spend_usd": 104.59
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-21",
+      "impressions": 4107,
+      "clicks": 35,
+      "spend_usd": 80.73
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "client-beta-social",
+      "date": "2026-03-22",
+      "impressions": 2816,
+      "clicks": 15,
+      "spend_usd": 26.87
+    },
+    {
+      "client_id": "client-beta",
+      "campaign_id": "broken",
+      "date": "2026-03-05",
+      "impressions": "x",
+      "clicks": 1,
+      "spend_usd": 1
+    },
+    {
+      "client_id": "client-alpha",
+      "campaign_id": "search-dup",
+      "date": "2026-03-05",
+      "impressions": 10,
+      "clicks": 50,
+      "spend_usd": 3
+    }
+  ]
+}
